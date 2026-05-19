@@ -1,0 +1,4 @@
+sv work ../../rtl/vga_pkg.sv
+sv work ../../rtl/draw_rect_ctl.sv
+sv work draw_rect_ctl_prog.sv
+sv work draw_rect_ctl_tb.sv

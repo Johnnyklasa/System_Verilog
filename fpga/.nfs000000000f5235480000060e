@@ -1,0 +1,57 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:47:39 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Thu May  7 12:47:06 2026
+# Process ID: 2086
+# Current directory: /home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga
+# Command line: vivado -mode tcl -source scripts/generate_bitstream.tcl
+# Log file: /home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/vivado.log
+# Journal file: /home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/vivado.jou
+# Running On: cadence22, OS: Linux, CPU Frequency: 3875.781 MHz, CPU Physical cores: 4, Host memory: 16720 MB
+#-----------------------------------------------------------
+source scripts/generate_bitstream.tcl
+source top_vga_basys3.tcl -notrace
+Command: synth_design -top top_vga_basys3 -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2467
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2717.805 ; gain = 0.000 ; free physical = 169 ; free virtual = 14709
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_vga_basys3' [/home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/rtl/top_vga_basys3.sv:15]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [/home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/rtl/clk_wiz_0.v:71]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0_clk_wiz' [/home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/rtl/clk_wiz_0_clk_wiz.v:69]
+INFO: [Synth 8-6157] synthesizing module 'IBUF' [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:55204]
+INFO: [Synth 8-6155] done synthesizing module 'IBUF' (1#1) [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:55204]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:63510]
+Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+Parameter CLKFBOUT_MULT_F bound to: 10.000000 - type: double 
+Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+Parameter CLKFBOUT_USE_FINE_PS bound to: FALSE - type: string 
+Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+Parameter CLKOUT0_DIVIDE_F bound to: 10.000000 - type: double 
+Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+Parameter CLKOUT0_USE_FINE_PS bound to: FALSE - type: string 
+Parameter CLKOUT1_DIVIDE bound to: 25 - type: integer 
+Parameter CLKOUT1_DUTY_CYCLE bound to: 0.500000 - type: double 
+Parameter CLKOUT1_PHASE bound to: 0.000000 - type: double 
+Parameter CLKOUT1_USE_FINE_PS bound to: FALSE - type: string 
+Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+Parameter COMPENSATION bound to: ZHOLD - type: string 
+Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (2#1) [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:63510]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:1083]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (3#1) [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:1083]
+INFO: [Synth 8-6157] synthesizing module 'BUFGCE' [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:1093]
+INFO: [Synth 8-6155] done synthesizing module 'BUFGCE' (4#1) [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:1093]
+INFO: [Synth 8-6157] synthesizing module 'BUFH' [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:1319]
+INFO: [Synth 8-6155] done synthesizing module 'BUFH' (5#1) [/home_local/Xilinx/Vivado/2021.2/scripts/rt/data/unisim_comp.v:1319]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0_clk_wiz' (6#1) [/home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/rtl/clk_wiz_0_clk_wiz.v:69]
+ERROR: [Synth 8-448] named port connection 'clk' does not exist for instance 'inst' of module 'clk_wiz_0_clk_wiz' [/home/student/ksitko/vga/uec2-lab1-vga-gr2-jrutkowski-ksitko/fpga/rtl/clk_wiz_0.v:90]
